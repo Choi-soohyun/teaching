@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>와이어프레임 09 결제 완료</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#333D4B}a:hover{color:#191F28}
+.box{background:#E5E8EB;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4E5968;font-size:13px;text-align:center}
+.tag{display:inline-block;background:#E8F3FF;color:#1B64DA;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:700}
+.btn{height:52px;border-radius:12px;background:#4E5968;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;border:0;font-family:inherit;width:100%}
+.btn2{height:52px;border-radius:12px;background:#E5E8EB;color:#333D4B;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;border:0;font-family:inherit;width:100%}
+</style>
+</helmet>
+<div style="width: 390px; height: 844px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #333D4B; display: flex; flex-direction: column; padding: 0 20px 24px; box-sizing: border-box">
+  <div style="flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 14px; text-align: center">
+    <div class="box" style="width: 72px; height: 72px; border-radius: 36px">✓</div>
+    <h1 style="margin: 0; font-size: 22px">결제가 완료됐어요</h1>
+    <p style="margin: 0; font-size: 14px; color: #4E5968">[상품명]을 지금 바로 시작할 수 있어요</p>
+    <div style="width: 100%; background: #F2F4F6; border-radius: 16px; padding: 16px; box-sizing: border-box; display: flex; flex-direction: column; gap: 8px; font-size: 13px; text-align: left">
+      <div style="display: flex; justify-content: space-between"><span>주문번호</span><span>[ ]</span></div>
+      <div style="display: flex; justify-content: space-between"><span>결제 금액</span><span>[ ]</span></div>
+      <div style="display: flex; justify-content: space-between"><span>영수증</span><span>보기 ›</span></div>
+    </div>
+    <span class="tag">GA4 purchase 이벤트 · 이메일/알림톡 발송 · 수강권 발급 (웹훅)</span>
+    <span class="tag">라이브 상품이면: Zoom 개인 링크 + 캘린더 추가 버튼</span>
+  </div>
+  <div style="display: flex; flex-direction: column; gap: 8px">
+    <button class="btn">바로 수강하기</button>
+    <button class="btn2">내 강의실로 가기</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":844}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

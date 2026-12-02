@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>디자인 시안 내 강의실</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1B64DA}a:hover{color:#1957C2}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1200px; background: #F2F4F6; font-family: 'Noto Sans KR', sans-serif; color: #191F28; display: flex; flex-direction: column; letter-spacing: -0.3px">
+  <header style="height: 56px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between">
+    <b style="font-size: 19px; font-weight: 800; letter-spacing: -0.6px">[브랜드]</b>
+    <button aria-label="알림" style="width: 44px; height: 44px; border: 0; background: none; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333D4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 16V11a6 6 0 0112 0v5l1.5 2h-15zM10 21h4"/></svg></button>
+  </header>
+  <section style="padding: 12px 24px 20px">
+    <h1 style="margin: 0; font-size: 24px; line-height: 1.4; font-weight: 800; letter-spacing: -0.6px">[이름]님,<br>오늘도 한 강 들어볼까요?</h1>
+  </section>
+  <section style="padding: 0 16px; display: flex; flex-direction: column; gap: 12px">
+    <div style="background: #fff; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 16px">
+      <span style="font-size: 14px; font-weight: 700; color: #4E5968">이어서 보기</span>
+      <div style="display: flex; gap: 14px; align-items: center"><div style="width: 88px; height: 56px; border-radius: 12px; background: #191F28"></div><div style="flex: 1; display: flex; flex-direction: column; gap: 4px"><b style="font-size: 17px">[강의 제목]</b><span style="font-size: 14px; color: #4E5968">2-3 [레슨명]</span></div></div>
+      <div style="display: flex; flex-direction: column; gap: 8px">
+        <div style="display: flex; justify-content: space-between; align-items: baseline"><b style="font-size: 22px; color: #1B64DA">45%</b><span style="font-size: 14px; color: #4E5968">[9]/[20]강 완료</span></div>
+        <div style="height: 8px; background: #F2F4F6; border-radius: 4px"><div style="width: 45%; height: 8px; background: #3182F6; border-radius: 4px"></div></div>
+      </div>
+      <button style="height: 52px; border-radius: 14px; border: 0; background: #2272EB; color: #fff; font-size: 16px; font-weight: 700; font-family: inherit">이어서 재생하기</button>
+    </div>
+    <div style="background: #fff; border-radius: 24px; padding: 22px; display: flex; flex-direction: column; gap: 14px">
+      <span style="font-size: 14px; font-weight: 700; color: #4E5968">예정된 라이브</span>
+      <div style="display: flex; justify-content: space-between; align-items: center; gap: 12px">
+        <div style="display: flex; flex-direction: column; gap: 4px"><b style="font-size: 17px">[라이브 주제]</b><span style="font-size: 14px; color: #4E5968">[MM월 DD일 (요일) 20:00]</span></div>
+        <span style="font-size: 14px; font-weight: 700; color: #1B64DA; background: #E8F3FF; padding: 6px 10px; border-radius: 8px">D-[N]</span>
+      </div>
+      <button style="height: 48px; border-radius: 14px; border: 0; background: #E8F3FF; color: #1B64DA; font-size: 15px; font-weight: 700; font-family: inherit">캘린더에 추가</button>
+    </div>
+    <div style="background: #fff; border-radius: 24px; padding: 8px 22px">
+      <a href="#" style="display: flex; justify-content: space-between; align-items: center; padding: 16px 0; text-decoration: none; color: inherit; border-bottom: 1px solid #F2F4F6"><div style="display: flex; gap: 14px; align-items: center"><div style="width: 40px; height: 40px; border-radius: 12px; background: #E8F3FF; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2272EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 4h10a4 4 0 014 4v12H9a4 4 0 01-4-4z"/></svg></div><div style="display: flex; flex-direction: column; gap: 2px"><b style="font-size: 16px">내 전자책</b><span style="font-size: 13px; color: #4E5968">[N]권</span></div></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7684" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+      <a href="#" style="display: flex; justify-content: space-between; align-items: center; padding: 16px 0; text-decoration: none; color: inherit; border-bottom: 1px solid #F2F4F6"><div style="display: flex; gap: 14px; align-items: center"><div style="width: 40px; height: 40px; border-radius: 12px; background: #E8F3FF; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#2272EB" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 5h10v14H5V9zM9 5v4H5M9 13h6M9 16h4"/></svg></div><div style="display: flex; flex-direction: column; gap: 2px"><b style="font-size: 16px">과제</b><span style="font-size: 13px; color: #4E5968">새 피드백 [N]개</span></div></div><span style="min-width: 22px; height: 22px; border-radius: 11px; background: #2272EB; color: #fff; font-size: 12px; font-weight: 700; display: flex; align-items: center; justify-content: center">[N]</span></a>
+      <a href="#" style="display: flex; justify-content: space-between; align-items: center; padding: 16px 0; text-decoration: none; color: inherit"><div style="display: flex; gap: 14px; align-items: center"><div style="width: 40px; height: 40px; border-radius: 12px; background: #F2F4F6; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#4E5968" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 3h12v18l-3-2-3 2-3-2-3 2zM9 8h6M9 12h6"/></svg></div><div style="display: flex; flex-direction: column; gap: 2px"><b style="font-size: 16px">구매 내역</b><span style="font-size: 13px; color: #4E5968">영수증 · 환불 요청</span></div></div><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7684" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a>
+    </div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1200}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

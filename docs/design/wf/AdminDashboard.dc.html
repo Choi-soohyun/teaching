@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>와이어프레임 14 관리자 대시보드</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#333D4B}a:hover{color:#191F28}
+.box{background:#E5E8EB;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4E5968;font-size:13px;text-align:center}
+.tag{display:inline-block;background:#E8F3FF;color:#1B64DA;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:700}
+.card{background:#fff;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:8px}
+.nav a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-size:14px}
+td,th{padding:10px 8px;border-bottom:1px solid #E5E8EB;text-align:left;font-size:13px}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 900px; background: #F2F4F6; font-family: 'Noto Sans KR', sans-serif; color: #333D4B; display: flex; flex-wrap: wrap; box-sizing: border-box">
+  <aside class="nav" style="flex: 1 1 220px; max-width: 100%; background: #fff; padding: 20px 12px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px">
+    <div class="box" style="width: 96px; height: 28px; margin: 0 12px 16px">[로고]</div>
+    <a href="#" style="background: #E5E8EB; font-weight: 700">대시보드</a>
+    <a href="#">상품 관리</a><a href="#">주문·환불</a><a href="#">수강생</a><a href="#">과제 채점</a><a href="#">칼럼·게시판</a><a href="#">라이브 일정</a><a href="#">쿠폰</a><a href="#">설정</a>
+  </aside>
+  <main style="flex: 999 1 560px; min-width: 0; padding: 28px; box-sizing: border-box; display: flex; flex-direction: column; gap: 20px">
+    <div style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 8px"><h1 style="margin: 0; font-size: 24px">대시보드</h1><span class="tag">/admin · noindex · 관리자 권한만</span></div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); gap: 16px">
+      <div class="card"><span style="font-size: 13px; color: #4E5968">오늘 매출</span><b style="font-size: 24px">[ ]원</b></div>
+      <div class="card"><span style="font-size: 13px; color: #4E5968">이번 달 매출</span><b style="font-size: 24px">[ ]원</b></div>
+      <div class="card"><span style="font-size: 13px; color: #4E5968">신규 수강생 (7일)</span><b style="font-size: 24px">[N]명</b></div>
+      <div class="card"><span style="font-size: 13px; color: #4E5968">미채점 과제</span><b style="font-size: 24px">[N]건</b></div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
+      <div class="card"><b>매출 추이 (30일)</b><div class="box" style="height: 220px">라인 차트</div></div>
+      <div class="card"><b>상품별 매출 비중</b><div class="box" style="height: 220px">막대 차트 (강의 / 전자책 / 라이브)</div></div>
+    </div>
+    <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap: 16px">
+      <div class="card"><b>최근 주문</b><div style="overflow-x: auto"><table style="width: 100%; border-collapse: collapse"><thead><tr><th>주문자</th><th>상품</th><th>금액</th><th>상태</th></tr></thead><tbody><tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>결제완료</td></tr><tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td>환불요청</td></tr></tbody></table></div></div>
+      <div class="card"><b>채점 대기 과제</b><div style="overflow-x: auto"><table style="width: 100%; border-collapse: collapse"><thead><tr><th>수강생</th><th>과제</th><th>제출일</th><th></th></tr></thead><tbody><tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td><a href="#">피드백 ›</a></td></tr><tr><td>[ ]</td><td>[ ]</td><td>[ ]</td><td><a href="#">피드백 ›</a></td></tr></tbody></table></div></div>
+    </div>
+    <div class="card"><b>다가오는 라이브</b><span style="font-size: 13px">[MM.DD 20:00] [라이브 주제] · 신청 [N]/[정원] · Zoom 링크 발송 완료</span></div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

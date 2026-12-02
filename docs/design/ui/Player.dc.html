@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>디자인 시안 강의 플레이어</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1B64DA}a:hover{color:#1957C2}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1100px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #191F28; display: flex; flex-direction: column; letter-spacing: -0.3px">
+  <div style="height: 219px; background: #191F28; position: relative; display: flex; align-items: center; justify-content: center">
+    <button aria-label="뒤로" style="position: absolute; left: 4px; top: 4px; width: 44px; height: 44px; border: 0; background: none; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <button aria-label="일시정지" style="width: 60px; height: 60px; border-radius: 30px; border: 0; background: rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><rect x="6" y="5" width="4" height="14" rx="1"/><rect x="14" y="5" width="4" height="14" rx="1"/></svg></button>
+    <span style="position: absolute; right: 12px; top: 16px; font-size: 11px; color: rgba(255,255,255,0.55)">[구매자 이메일]</span>
+    <div style="position: absolute; left: 16px; right: 16px; bottom: 14px; display: flex; flex-direction: column; gap: 8px">
+      <div style="height: 4px; background: rgba(255,255,255,0.25); border-radius: 2px"><div style="width: 38%; height: 4px; background: #3182F6; border-radius: 2px"></div></div>
+      <div style="display: flex; justify-content: space-between; font-size: 12px; color: #fff"><span>[04:12] / [11:05]</span><span>1.25x · 1080p</span></div>
+    </div>
+  </div>
+  <section style="padding: 22px 24px; display: flex; flex-direction: column; gap: 8px">
+    <span style="font-size: 14px; color: #4E5968">[강의 제목] · 2장</span>
+    <h1 style="margin: 0; font-size: 22px; line-height: 1.4; font-weight: 800; letter-spacing: -0.5px">2-3 [레슨명]</h1>
+    <div style="display: flex; gap: 8px; margin-top: 10px">
+      <button style="flex: 1; height: 52px; border-radius: 14px; border: 0; background: #F2F4F6; color: #333D4B; font-size: 16px; font-weight: 700; font-family: inherit">이전 강의</button>
+      <button style="flex: 1; height: 52px; border-radius: 14px; border: 0; background: #2272EB; color: #fff; font-size: 16px; font-weight: 700; font-family: inherit">다음 강의</button>
+    </div>
+  </section>
+  <nav style="display: flex; padding: 0 12px; border-bottom: 1px solid #F2F4F6">
+    <a href="#" style="flex: 1; text-align: center; padding: 14px 0; font-size: 16px; font-weight: 700; color: #191F28; text-decoration: none; border-bottom: 2px solid #191F28">목차</a>
+    <a href="#" style="flex: 1; text-align: center; padding: 14px 0; font-size: 16px; font-weight: 500; color: #6B7684; text-decoration: none">자료</a>
+    <a href="#" style="flex: 1; text-align: center; padding: 14px 0; font-size: 16px; font-weight: 500; color: #6B7684; text-decoration: none">질문</a>
+    <a href="#" style="flex: 1; text-align: center; padding: 14px 0; font-size: 16px; font-weight: 500; color: #6B7684; text-decoration: none">과제</a>
+  </nav>
+  <section style="padding: 20px 24px; display: flex; flex-direction: column; gap: 4px">
+    <div style="display: flex; justify-content: space-between; align-items: baseline; margin-bottom: 12px"><b style="font-size: 16px">2. [섹션명]</b><span style="font-size: 14px; color: #4E5968">[9]/[20]강 완료</span></div>
+    <div style="display: flex; gap: 14px; align-items: center; padding: 12px 0"><div style="width: 26px; height: 26px; border-radius: 13px; background: #2272EB; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div><span style="flex: 1; font-size: 16px; color: #4E5968">2-1 [레슨명]</span><span style="font-size: 13px; color: #6B7684">[mm:ss]</span></div>
+    <div style="display: flex; gap: 14px; align-items: center; padding: 12px 0"><div style="width: 26px; height: 26px; border-radius: 13px; background: #2272EB; display: flex; align-items: center; justify-content: center"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg></div><span style="flex: 1; font-size: 16px; color: #4E5968">2-2 [레슨명]</span><span style="font-size: 13px; color: #6B7684">[mm:ss]</span></div>
+    <div style="display: flex; gap: 14px; align-items: center; padding: 12px 14px; margin: 0 -14px; background: #E8F3FF; border-radius: 14px"><div style="width: 26px; height: 26px; border-radius: 13px; border: 2px solid #2272EB; box-sizing: border-box; display: flex; align-items: center; justify-content: center"><svg width="10" height="10" viewBox="0 0 24 24" fill="#2272EB" aria-hidden="true"><path d="M7 4v16l13-8z"/></svg></div><b style="flex: 1; font-size: 16px; color: #1B64DA">2-3 [레슨명]</b><span style="font-size: 13px; color: #1B64DA">재생 중</span></div>
+    <div style="display: flex; gap: 14px; align-items: center; padding: 12px 0"><div style="width: 26px; height: 26px; border-radius: 13px; border: 2px solid #D1D6DB; box-sizing: border-box"></div><span style="flex: 1; font-size: 16px">2-4 [레슨명]</span><span style="font-size: 13px; color: #6B7684">[mm:ss]</span></div>
+    <div style="display: flex; gap: 14px; align-items: center; padding: 12px 0"><div style="width: 26px; height: 26px; border-radius: 13px; border: 2px solid #D1D6DB; box-sizing: border-box"></div><span style="flex: 1; font-size: 16px">2-5 [레슨명]</span><span style="font-size: 13px; color: #6B7684">[mm:ss]</span></div>
+    <div style="display: flex; justify-content: space-between; align-items: center; padding: 18px 0 0; margin-top: 8px; border-top: 1px solid #F2F4F6"><b style="font-size: 16px">3. [섹션명]</b><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7684" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1100}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

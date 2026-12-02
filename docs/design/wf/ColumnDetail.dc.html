@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>와이어프레임 06-2 칼럼 상세</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#333D4B}a:hover{color:#191F28}
+.box{background:#E5E8EB;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4E5968;font-size:13px;text-align:center}
+.ln{height:10px;background:#D1D6DB;border-radius:4px}
+.tag{display:inline-block;background:#E8F3FF;color:#1B64DA;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:700}
+.btn{height:52px;border-radius:12px;background:#4E5968;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;border:0;font-family:inherit;width:100%}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1700px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #333D4B; display: flex; flex-direction: column">
+  <header style="height: 56px; padding: 0 20px; display: flex; align-items: center; border-bottom: 1px solid #E5E8EB"><div class="box" style="width: 28px; height: 28px">‹</div></header>
+  <article style="padding: 20px; display: flex; flex-direction: column; gap: 14px">
+    <div style="font-size: 12px; color: #4E5968">홈 › 칼럼 › [카테고리] <span class="tag">BreadcrumbList</span></div>
+    <span class="tag" style="align-self: flex-start">H1 · BlogPosting (author, datePublished, dateModified)</span>
+    <h1 style="margin: 0; font-size: 24px; line-height: 1.4">[질문형 제목: ~은 어떻게 하나요?]</h1>
+    <div style="display: flex; gap: 8px; align-items: center; font-size: 12px; color: #4E5968"><div class="box" style="width: 28px; height: 28px; border-radius: 14px">사진</div>[저자] · 작성 [날짜] · 수정 [날짜]</div>
+    <section style="padding: 16px; background: #F2F4F6; border-radius: 16px; display: flex; flex-direction: column; gap: 8px">
+      <span class="tag" style="align-self: flex-start">AEO/GEO: 결론 요약 박스 (AI 인용 1순위)</span>
+      <b style="font-size: 15px">한 줄 답</b>
+      <div class="ln"></div><div class="ln" style="width: 80%"></div>
+      <span style="font-size: 13px">· 핵심 1 · 핵심 2 · 핵심 3</span>
+    </section>
+    <section style="padding: 14px 16px; border: 1px solid #E5E8EB; border-radius: 12px; display: flex; flex-direction: column; gap: 8px; font-size: 13px">
+      <b>목차</b><a href="#s1">1. [소제목]</a><a href="#s2">2. [소제목]</a><a href="#s3">3. [소제목]</a>
+    </section>
+    <h2 id="s1" style="margin: 8px 0 0; font-size: 19px">1. [질문형 소제목]</h2>
+    <div class="ln"></div><div class="ln"></div><div class="ln" style="width: 70%"></div>
+    <div class="box" style="height: 160px">이미지 (alt 텍스트 필수)</div>
+    <h2 id="s2" style="margin: 8px 0 0; font-size: 19px">2. [비교표 / 단계별 리스트]</h2>
+    <div class="box" style="height: 120px">표 (스니펫 노출용)</div>
+    <span style="font-size: 12px; color: #4E5968">출처: [자료명, 링크] <span class="tag">GEO: 출처·수치 명시</span></span>
+    <h2 id="s3" style="margin: 8px 0 0; font-size: 19px">3. 자주 묻는 질문 <span class="tag">FAQPage</span></h2>
+    <div class="box" style="height: 100px">Q&amp;A 3개</div>
+  </article>
+  <section style="margin: 8px 20px; padding: 16px; background: #F2F4F6; border-radius: 16px; display: flex; flex-direction: column; gap: 12px">
+    <span class="tag" style="align-self: flex-start">내부 링크 → 상품 상세 (전환)</span>
+    <b style="font-size: 15px">이 주제를 더 깊게 배우고 싶다면</b>
+    <div style="display: flex; gap: 12px; background: #fff; border-radius: 12px; padding: 12px"><div class="box" style="width: 64px; height: 64px">썸네일</div><div style="flex: 1; display: flex; flex-direction: column; gap: 6px"><div class="ln"></div><b style="font-size: 13px">[가격]</b></div></div>
+    <button class="btn">강의 보러가기</button>
+  </section>
+  <section style="padding: 20px; display: flex; gap: 12px; align-items: center; border-top: 1px solid #E5E8EB; margin-top: 16px">
+    <div class="box" style="width: 48px; height: 48px; border-radius: 24px">사진</div>
+    <div style="display: flex; flex-direction: column; gap: 4px; font-size: 12px"><b style="font-size: 14px">[저자 이름]</b><span>[경력 한 줄] <span class="tag">Person</span></span></div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1700}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

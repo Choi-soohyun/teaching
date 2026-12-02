@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>와이어프레임 04 전자책 상세</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#333D4B}a:hover{color:#191F28}
+.box{background:#E5E8EB;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4E5968;font-size:13px;text-align:center}
+.ln{height:10px;background:#D1D6DB;border-radius:4px}
+.tag{display:inline-block;background:#E8F3FF;color:#1B64DA;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:700}
+.btn{height:52px;border-radius:12px;background:#4E5968;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;border:0;font-family:inherit}
+.btn2{height:52px;border-radius:12px;background:#E5E8EB;color:#333D4B;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;border:0;font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1300px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #333D4B; display: flex; flex-direction: column; position: relative">
+  <header style="height: 56px; padding: 0 20px; display: flex; align-items: center; border-bottom: 1px solid #E5E8EB"><div class="box" style="width: 28px; height: 28px">‹</div></header>
+  <section style="padding: 28px 20px; background: #F2F4F6; display: flex; justify-content: center"><div class="box" style="width: 160px; height: 220px; background: #D1D6DB">전자책 표지</div></section>
+  <section style="padding: 20px; display: flex; flex-direction: column; gap: 10px">
+    <span class="tag" style="align-self: flex-start">H1 · Book + Offer JSON-LD (bookFormat: EBook)</span>
+    <h1 style="margin: 0; font-size: 22px">[전자책 제목]</h1>
+    <p style="margin: 0; font-size: 14px; color: #4E5968">[한 줄 요약] · PDF [N]쪽</p>
+  </section>
+  <section style="padding: 8px 20px 20px; display: flex; flex-direction: column; gap: 10px">
+    <h2 style="margin: 0; font-size: 18px">목차</h2>
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><span>1. [챕터명]</span><span>2. [챕터명]</span><span>3. [챕터명]</span><span>4. [챕터명]</span></div>
+  </section>
+  <section style="margin: 0 20px; padding: 16px; border: 1px dashed #B0B8C1; border-radius: 16px; display: flex; flex-direction: column; gap: 10px">
+    <b style="font-size: 15px">샘플 먼저 읽어보기</b>
+    <span style="font-size: 13px; color: #4E5968">이메일을 남기면 1장을 무료로 보내드려요 (리드 수집)</span>
+    <button class="btn2">무료 샘플 받기</button>
+  </section>
+  <section style="padding: 24px 20px; display: flex; flex-direction: column; gap: 8px">
+    <h2 style="margin: 0; font-size: 18px">구매 후 이용 안내</h2>
+    <span style="font-size: 13px; color: #4E5968">· 내 강의실에서 바로 다운로드 (서명 URL)</span>
+    <span style="font-size: 13px; color: #4E5968">· 구매자 정보 워터마크가 삽입돼요</span>
+    <span style="font-size: 13px; color: #4E5968">· 다운로드 후에는 청약철회가 제한돼요</span>
+  </section>
+  <section style="padding: 0 20px 120px"><h2 style="margin: 0 0 8px; font-size: 18px">FAQ <span class="tag">FAQPage</span></h2><div class="box" style="height: 100px">질문 아코디언</div></section>
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 24px; background: #fff; border-top: 1px solid #E5E8EB; display: flex; gap: 12px; align-items: center">
+    <b style="font-size: 18px">[가격]</b>
+    <button class="btn" style="flex: 1">구매하기</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1300}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

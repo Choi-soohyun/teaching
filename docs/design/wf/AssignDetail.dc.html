@@ -1,0 +1,66 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>와이어프레임 13-2 과제 제출·피드백</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#333D4B}a:hover{color:#191F28}
+.box{background:#E5E8EB;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4E5968;font-size:13px;text-align:center}
+.ln{height:10px;background:#D1D6DB;border-radius:4px}
+.tag{display:inline-block;background:#E8F3FF;color:#1B64DA;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:700}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1500px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #333D4B; display: flex; flex-direction: column">
+  <header style="height: 56px; padding: 0 20px; display: flex; align-items: center; gap: 12px; border-bottom: 1px solid #E5E8EB"><div class="box" style="width: 28px; height: 28px">‹</div><b style="font-size: 15px">과제 제출</b></header>
+  <section style="padding: 20px; display: flex; flex-direction: column; gap: 10px; background: #F2F4F6">
+    <b style="font-size: 12px; color: #4E5968">과제 3 · 마감 [MM.DD]</b>
+    <h1 style="margin: 0; font-size: 19px">[과제명]</h1>
+    <div class="ln"></div><div class="ln" style="width: 75%"></div>
+    <span style="font-size: 12px; color: #4E5968">제출 형식: [텍스트 / 이미지 / PDF / 링크]</span>
+  </section>
+  <section style="padding: 20px; display: flex; flex-direction: column; gap: 12px">
+    <span class="tag" style="align-self: flex-start">A. 제출 폼</span>
+    <label for="wf-title" style="font-size: 13px; font-weight: 700">제목</label>
+    <input id="wf-title" style="height: 44px; border: 1px solid #D1D6DB; border-radius: 10px; padding: 0 12px" placeholder="제목을 입력해주세요">
+    <span style="font-size: 13px; font-weight: 700">내용</span>
+    <div style="border: 1px solid #D1D6DB; border-radius: 10px; overflow: hidden">
+      <div style="height: 40px; background: #F9FAFB; display: flex; align-items: center; gap: 14px; padding: 0 12px; font-size: 13px; border-bottom: 1px solid #E5E8EB"><b>B</b><i>I</i><span>H2</span><span>•</span><span>링크</span><span>이미지</span><span>코드</span></div>
+      <div style="height: 180px; padding: 12px; font-size: 13px; color: #4E5968">Tiptap 에디터 영역</div>
+    </div>
+    <span style="font-size: 13px; font-weight: 700">첨부파일</span>
+    <div style="height: 88px; border: 1px dashed #B0B8C1; border-radius: 12px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; font-size: 13px; color: #4E5968"><span>파일을 끌어오거나 눌러서 올리세요</span><span style="font-size: 11px">최대 [N]MB · R2 비공개 저장</span></div>
+    <div style="display: flex; justify-content: space-between; align-items: center; padding: 10px 12px; background: #F2F4F6; border-radius: 10px; font-size: 13px"><span>[파일명].pdf · 2.1MB</span><span>✕</span></div>
+    <div style="display: flex; gap: 8px; margin-top: 4px">
+      <button style="flex: 1; height: 52px; border-radius: 12px; border: 0; background: #E5E8EB; font-weight: 700; font-family: inherit">임시저장</button>
+      <button style="flex: 2; height: 52px; border-radius: 12px; border: 0; background: #4E5968; color: #fff; font-weight: 700; font-family: inherit">제출하기</button>
+    </div>
+  </section>
+  <div style="height: 10px; background: #F2F4F6"></div>
+  <section style="padding: 20px; display: flex; flex-direction: column; gap: 12px">
+    <span class="tag" style="align-self: flex-start">B. 제출 후 상세 + 관리자 피드백</span>
+    <div style="display: flex; justify-content: space-between; font-size: 12px; color: #4E5968"><span>제출 [MM.DD HH:mm]</span><span>수정 · 삭제</span></div>
+    <div class="ln"></div><div class="ln"></div><div class="ln" style="width: 60%"></div>
+    <div style="padding: 16px; background: #F2F4F6; border-radius: 16px; display: flex; flex-direction: column; gap: 8px">
+      <div style="display: flex; gap: 8px; align-items: center"><div class="box" style="width: 32px; height: 32px; border-radius: 16px; background: #D1D6DB">강</div><b style="font-size: 14px">[강사 이름]</b><span style="font-size: 12px; color: #4E5968">[MM.DD]</span></div>
+      <div class="ln" style="background: #D1D6DB"></div><div class="ln" style="width: 80%"></div>
+      <span style="font-size: 12px; color: #4E5968">피드백 등록 시 알림톡 발송</span>
+    </div>
+    <label for="wf-reply" style="font-size: 13px; font-weight: 700">추가 질문 남기기</label>
+    <div style="display: flex; gap: 8px"><input id="wf-reply" style="flex: 1; height: 44px; border: 1px solid #D1D6DB; border-radius: 10px; padding: 0 12px" placeholder="댓글 입력"><button style="height: 44px; padding: 0 16px; border-radius: 10px; border: 0; background: #E5E8EB; font-family: inherit; font-weight: 700">등록</button></div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1500}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

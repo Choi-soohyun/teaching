@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>디자인 시안 결제</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1B64DA}a:hover{color:#1957C2}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1300px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #191F28; display: flex; flex-direction: column; position: relative; letter-spacing: -0.3px">
+  <header style="height: 56px; padding: 0 8px; display: flex; align-items: center">
+    <button aria-label="뒤로" style="width: 44px; height: 44px; border: 0; background: none; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333D4B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+  </header>
+  <section style="padding: 8px 24px 28px">
+    <h1 style="margin: 0; font-size: 26px; line-height: 1.4; font-weight: 800; letter-spacing: -0.7px">[판매가]원을<br>결제할게요</h1>
+  </section>
+  <section style="margin: 0 20px; padding: 18px; background: #F9FAFB; border-radius: 20px; display: flex; gap: 14px; align-items: center">
+    <div style="width: 64px; height: 64px; border-radius: 14px; background: #E5E8EB"></div>
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #4E5968">동영상 강의 · [N]일 수강</span><b style="font-size: 16px; line-height: 1.4">[강의 제목]</b></div>
+  </section>
+  <section style="padding: 28px 24px 8px; display: flex; flex-direction: column; gap: 14px">
+    <h2 style="margin: 0; font-size: 18px; font-weight: 700">쿠폰</h2>
+    <button style="height: 56px; border-radius: 14px; border: 0; background: #F2F4F6; padding: 0 16px; display: flex; justify-content: space-between; align-items: center; font-family: inherit; font-size: 16px; color: #191F28"><span>사용 가능한 쿠폰 <b style="color: #1B64DA">[N]장</b></span><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7684" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></button>
+  </section>
+  <section style="padding: 28px 24px 8px; display: flex; flex-direction: column; gap: 14px">
+    <h2 style="margin: 0; font-size: 18px; font-weight: 700">결제 수단</h2>
+    <div style="border-radius: 16px; border: 2px solid #2272EB; padding: 16px; display: flex; gap: 12px; align-items: center"><div style="width: 22px; height: 22px; border-radius: 11px; border: 6px solid #2272EB; box-sizing: border-box"></div><b style="font-size: 16px">신용·체크카드</b></div>
+    <div style="border-radius: 16px; border: 1px solid #E5E8EB; padding: 17px; display: flex; gap: 12px; align-items: center"><div style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid #D1D6DB; box-sizing: border-box"></div><span style="font-size: 16px">간편결제</span></div>
+    <div style="border-radius: 16px; border: 1px solid #E5E8EB; padding: 17px; display: flex; gap: 12px; align-items: center"><div style="width: 22px; height: 22px; border-radius: 11px; border: 2px solid #D1D6DB; box-sizing: border-box"></div><span style="font-size: 16px">계좌이체</span></div>
+    <span style="font-size: 13px; color: #6B7684">실제 구현 시 이 영역은 토스페이먼츠 결제위젯이 렌더링돼요</span>
+  </section>
+  <section style="margin: 20px 20px 0; padding: 20px; background: #F9FAFB; border-radius: 20px; display: flex; flex-direction: column; gap: 12px">
+    <div style="display: flex; justify-content: space-between; font-size: 15px; color: #4E5968"><span>상품 금액</span><span>[정가]원</span></div>
+    <div style="display: flex; justify-content: space-between; font-size: 15px; color: #4E5968"><span>할인</span><span style="color: #1B64DA">-[ ]원</span></div>
+    <div style="height: 1px; background: #E5E8EB"></div>
+    <div style="display: flex; justify-content: space-between; font-size: 18px"><b>최종 결제 금액</b><b>[판매가]원</b></div>
+  </section>
+  <section style="padding: 24px 24px 150px; display: flex; flex-direction: column; gap: 14px">
+    <label style="display: flex; gap: 12px; align-items: center; font-size: 16px; font-weight: 700"><input type="checkbox" checked style="width: 22px; height: 22px; accent-color: #2272EB">필수 약관 전체 동의</label>
+    <div style="padding-left: 34px; display: flex; flex-direction: column; gap: 10px; font-size: 14px; color: #4E5968">
+      <span>이용약관 및 환불정책</span>
+      <span>수강 시작 후 청약철회 제한 안내</span>
+      <span>개인정보 수집·이용</span>
+    </div>
+  </section>
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 28px; background: #fff">
+    <button style="width: 100%; height: 56px; border-radius: 16px; border: 0; background: #2272EB; color: #fff; font-size: 17px; font-weight: 700; font-family: inherit">[판매가]원 결제하기</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1300}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

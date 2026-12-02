@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>와이어프레임 03 강의 상세</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#333D4B}a:hover{color:#191F28}
+.box{background:#E5E8EB;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4E5968;font-size:13px;text-align:center}
+.ln{height:10px;background:#D1D6DB;border-radius:4px}
+.tag{display:inline-block;background:#E8F3FF;color:#1B64DA;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:700}
+.btn{height:52px;border-radius:12px;background:#4E5968;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;border:0;font-family:inherit}
+.acc{display:flex;justify-content:space-between;align-items:center;padding:14px 0;border-bottom:1px solid #E5E8EB;font-size:14px}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1900px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #333D4B; display: flex; flex-direction: column; position: relative">
+  <header style="height: 56px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #E5E8EB">
+    <div class="box" style="width: 28px; height: 28px">‹</div>
+    <div class="box" style="width: 28px; height: 28px">공유</div>
+  </header>
+  <div class="box" style="height: 220px; border-radius: 0">무료 미리보기 영상 ▶<br>(VideoObject)</div>
+  <section style="padding: 20px; display: flex; flex-direction: column; gap: 10px">
+    <div style="font-size: 12px; color: #4E5968">홈 › 강의 › [카테고리] <span class="tag">BreadcrumbList</span></div>
+    <span class="tag" style="align-self: flex-start">H1 · Course + Offer JSON-LD · isAccessibleForFree:false</span>
+    <h1 style="margin: 0; font-size: 22px; line-height: 1.4">[강의 제목]</h1>
+    <p style="margin: 0; font-size: 14px; color: #4E5968">[이 강의를 들으면 무엇을 할 수 있게 되는지 한 줄]</p>
+    <div style="font-size: 13px; color: #4E5968">★ [평점] · 후기 [N]개 · 총 [N]강 · [N]시간</div>
+  </section>
+  <nav style="display: flex; border-bottom: 1px solid #E5E8EB; font-size: 14px; position: sticky; top: 0; background: #fff">
+    <a href="#intro" style="flex: 1; text-align: center; padding: 12px 0; font-weight: 700; border-bottom: 2px solid #333D4B; text-decoration: none">소개</a>
+    <a href="#curri" style="flex: 1; text-align: center; padding: 12px 0; text-decoration: none">커리큘럼</a>
+    <a href="#review" style="flex: 1; text-align: center; padding: 12px 0; text-decoration: none">후기</a>
+    <a href="#faq" style="flex: 1; text-align: center; padding: 12px 0; text-decoration: none">FAQ</a>
+  </nav>
+  <section id="intro" style="padding: 24px 20px; display: flex; flex-direction: column; gap: 10px">
+    <span class="tag" style="align-self: flex-start">AEO: 질문형 소제목 + 결론 먼저</span>
+    <h2 style="margin: 0; font-size: 18px">이 강의는 누구에게 필요한가요?</h2>
+    <div class="ln"></div><div class="ln" style="width: 80%"></div>
+    <div class="box" style="height: 160px; margin-top: 6px">상세 이미지 / 결과물 예시</div>
+  </section>
+  <section id="curri" style="padding: 8px 20px 24px">
+    <h2 style="margin: 0 0 6px; font-size: 18px">커리큘럼</h2>
+    <div class="acc"><b>1장. [섹션명]</b><span>[N]강 ▾</span></div>
+    <div style="padding: 8px 0 8px 12px; font-size: 13px; color: #4E5968; display: flex; flex-direction: column; gap: 8px"><span>▶ 1-1 [레슨명] · 미리보기</span><span>🔒 1-2 [레슨명]</span></div>
+    <div class="acc"><b>2장. [섹션명]</b><span>[N]강 ▸</span></div>
+    <div class="acc"><b>3장. [섹션명]</b><span>[N]강 ▸</span></div>
+  </section>
+  <section style="margin: 0 20px; padding: 16px; background: #F2F4F6; border-radius: 16px; display: flex; gap: 12px; align-items: center">
+    <div class="box" style="width: 56px; height: 56px; border-radius: 28px; background: #D1D6DB">사진</div>
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 4px"><b style="font-size: 14px">[저자 이름]</b><span style="font-size: 12px; color: #4E5968">[경력 한 줄] · 소개 페이지 →</span></div>
+  </section>
+  <div style="padding: 4px 20px"><span class="tag">Person (E-E-A-T) · sameAs</span></div>
+  <section id="review" style="padding: 24px 20px; display: flex; flex-direction: column; gap: 10px">
+    <h2 style="margin: 0; font-size: 18px">수강생 후기</h2>
+    <div class="box" style="height: 80px">후기 1</div><div class="box" style="height: 80px">후기 2</div>
+  </section>
+  <section id="faq" style="padding: 8px 20px 120px">
+    <h2 style="margin: 0 0 6px; font-size: 18px">자주 묻는 질문 <span class="tag">FAQPage</span></h2>
+    <div class="acc"><span>수강 기간은 얼마나 되나요?</span><span>▾</span></div>
+    <div class="acc"><span>환불은 어떻게 하나요?</span><span>▾</span></div>
+    <div class="acc"><span>모바일로도 볼 수 있나요?</span><span>▾</span></div>
+  </section>
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 24px; background: #fff; border-top: 1px solid #E5E8EB; display: flex; gap: 12px; align-items: center">
+    <div style="display: flex; flex-direction: column"><span style="font-size: 12px; color: #4E5968">[정가]</span><b style="font-size: 18px">[판매가]</b></div>
+    <button class="btn" style="flex: 1">수강 신청하기</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

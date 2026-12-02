@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>와이어프레임 07 소개</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#333D4B}a:hover{color:#191F28}
+.box{background:#E5E8EB;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4E5968;font-size:13px;text-align:center}
+.ln{height:10px;background:#D1D6DB;border-radius:4px}
+.tag{display:inline-block;background:#E8F3FF;color:#1B64DA;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:700}
+.stat{flex:1;background:#F2F4F6;border-radius:12px;padding:14px 8px;display:flex;flex-direction:column;align-items:center;gap:4px}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1300px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #333D4B; display: flex; flex-direction: column">
+  <header style="height: 56px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #E5E8EB">
+    <div class="box" style="width: 96px; height: 28px">[로고]</div>
+    <div class="box" style="width: 28px; height: 28px">≡</div>
+  </header>
+  <section style="padding: 28px 20px; display: flex; flex-direction: column; align-items: center; gap: 12px; text-align: center">
+    <span class="tag">ProfilePage + Person JSON-LD (jobTitle, knowsAbout, sameAs)</span>
+    <div class="box" style="width: 120px; height: 120px; border-radius: 60px">프로필 사진</div>
+    <h1 style="margin: 0; font-size: 24px">[이름]</h1>
+    <p style="margin: 0; font-size: 14px; color: #4E5968">[한 줄 소개: 무엇을 가르치는 사람인지]</p>
+    <div style="display: flex; gap: 10px"><div class="box" style="width: 36px; height: 36px; border-radius: 18px">YT</div><div class="box" style="width: 36px; height: 36px; border-radius: 18px">IG</div><div class="box" style="width: 36px; height: 36px; border-radius: 18px">in</div></div>
+    <span class="tag">sameAs = SNS 링크 (GEO: 저자 엔티티 연결)</span>
+  </section>
+  <section style="padding: 0 20px 24px; display: flex; gap: 8px">
+    <div class="stat"><b style="font-size: 18px">[N]</b><span style="font-size: 11px">누적 수강생</span></div>
+    <div class="stat"><b style="font-size: 18px">[N]년</b><span style="font-size: 11px">실무 경력</span></div>
+    <div class="stat"><b style="font-size: 18px">[N]</b><span style="font-size: 11px">출간 / 강의</span></div>
+  </section>
+  <section style="padding: 0 20px 24px; display: flex; flex-direction: column; gap: 10px">
+    <span class="tag" style="align-self: flex-start">E-E-A-T: 경험·전문성 근거</span>
+    <h2 style="margin: 0; font-size: 18px">경력</h2>
+    <div style="display: flex; flex-direction: column; gap: 10px; font-size: 14px"><span>[연도] [회사/직함]</span><span>[연도] [회사/직함]</span><span>[연도] [수상·출간·언론 소개]</span></div>
+  </section>
+  <section style="padding: 0 20px 24px; display: flex; flex-direction: column; gap: 10px">
+    <h2 style="margin: 0; font-size: 18px">왜 이 강의를 만들었나요?</h2>
+    <div class="ln"></div><div class="ln"></div><div class="ln" style="width: 60%"></div>
+  </section>
+  <section style="padding: 0 20px 24px; display: flex; flex-direction: column; gap: 10px">
+    <h2 style="margin: 0; font-size: 18px">언론·외부 활동</h2>
+    <div class="box" style="height: 80px">기사 / 인터뷰 / 강연 링크</div>
+  </section>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1300}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

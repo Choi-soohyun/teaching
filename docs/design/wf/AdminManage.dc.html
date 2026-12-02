@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>와이어프레임 15 상품·게시글 관리</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#333D4B}a:hover{color:#191F28}
+.box{background:#E5E8EB;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4E5968;font-size:13px;text-align:center}
+.tag{display:inline-block;background:#E8F3FF;color:#1B64DA;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:700}
+.card{background:#fff;border-radius:16px;padding:20px;display:flex;flex-direction:column;gap:10px;box-sizing:border-box}
+.nav a{display:block;padding:10px 12px;border-radius:8px;text-decoration:none;font-size:14px}
+.in{height:40px;border:1px solid #D1D6DB;border-radius:8px;padding:0 10px;font-family:inherit}
+label{font-size:13px;font-weight:700}
+td,th{padding:10px 8px;border-bottom:1px solid #E5E8EB;text-align:left;font-size:13px}
+</style>
+</helmet>
+<div style="width: 100%; min-height: 900px; background: #F2F4F6; font-family: 'Noto Sans KR', sans-serif; color: #333D4B; display: flex; flex-wrap: wrap; box-sizing: border-box">
+  <aside class="nav" style="flex: 1 1 220px; max-width: 100%; background: #fff; padding: 20px 12px; box-sizing: border-box; display: flex; flex-direction: column; gap: 4px">
+    <div class="box" style="width: 96px; height: 28px; margin: 0 12px 16px">[로고]</div>
+    <a href="#">대시보드</a>
+    <a href="#" style="background: #E5E8EB; font-weight: 700">상품 관리</a>
+    <a href="#">주문·환불</a><a href="#">수강생</a><a href="#">과제 채점</a><a href="#">칼럼·게시판</a><a href="#">라이브 일정</a><a href="#">쿠폰</a><a href="#">설정</a>
+  </aside>
+  <main style="flex: 999 1 560px; min-width: 0; padding: 28px; box-sizing: border-box; display: flex; flex-wrap: wrap; gap: 20px; align-content: flex-start">
+    <div class="card" style="flex: 1 1 380px; min-width: 0">
+      <div style="display: flex; justify-content: space-between; align-items: center"><h1 style="margin: 0; font-size: 20px">상품 목록</h1><button style="height: 36px; padding: 0 14px; border-radius: 8px; border: 0; background: #4E5968; color: #fff; font-family: inherit; font-weight: 700">+ 새 상품</button></div>
+      <div style="overflow-x: auto"><table style="width: 100%; border-collapse: collapse"><thead><tr><th>유형</th><th>상품명</th><th>가격</th><th>상태</th></tr></thead><tbody>
+        <tr style="background: #F9FAFB"><td>강의</td><td>[ ]</td><td>[ ]</td><td>판매중</td></tr>
+        <tr><td>전자책</td><td>[ ]</td><td>[ ]</td><td>판매중</td></tr>
+        <tr><td>라이브</td><td>[ ]</td><td>[ ]</td><td>모집중</td></tr>
+        <tr><td>강의</td><td>[ ]</td><td>[ ]</td><td>임시저장</td></tr>
+      </tbody></table></div>
+      <span class="tag" style="align-self: flex-start">칼럼·게시판 관리도 같은 목록 + 편집 구조</span>
+    </div>
+    <div class="card" style="flex: 2 1 460px; min-width: 0">
+      <h2 style="margin: 0; font-size: 20px">상품 편집</h2>
+      <label for="a-name">상품명</label><input id="a-name" class="in">
+      <label for="a-slug">URL 슬러그</label><input id="a-slug" class="in" placeholder="/courses/[slug]">
+      <div style="display: flex; gap: 12px; flex-wrap: wrap"><div style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 6px"><label for="a-price">정가</label><input id="a-price" class="in"></div><div style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 6px"><label for="a-sale">판매가</label><input id="a-sale" class="in"></div><div style="flex: 1 1 140px; display: flex; flex-direction: column; gap: 6px"><label for="a-period">수강 기간</label><input id="a-period" class="in" placeholder="[N]일"></div></div>
+      <label>상세 설명</label><div class="box" style="height: 120px">Tiptap 에디터</div>
+      <label>커리큘럼 / 영상 업로드</label><div class="box" style="height: 80px">섹션·레슨 드래그 정렬 + Stream 업로드</div>
+      <div style="padding: 16px; background: #F2F4F6; border-radius: 12px; display: flex; flex-direction: column; gap: 8px">
+        <span class="tag" style="align-self: flex-start">SEO 패널</span>
+        <label for="a-mt">메타 타이틀 (60자)</label><input id="a-mt" class="in">
+        <label for="a-md">메타 설명 (155자)</label><input id="a-md" class="in">
+        <label>FAQ (FAQPage로 자동 출력)</label><div class="box" style="height: 60px; background: #fff">질문 / 답변 추가</div>
+        <label>OG 이미지</label><div class="box" style="height: 60px; background: #fff">1200×630 업로드</div>
+        <span style="font-size: 12px; color: #4E5968">발행 시 sitemap 갱신 + IndexNow 핑 자동</span>
+      </div>
+      <div style="display: flex; gap: 8px; justify-content: flex-end"><button style="height: 44px; padding: 0 18px; border-radius: 10px; border: 0; background: #E5E8EB; font-family: inherit; font-weight: 700">미리보기</button><button style="height: 44px; padding: 0 18px; border-radius: 10px; border: 0; background: #4E5968; color: #fff; font-family: inherit; font-weight: 700">발행</button></div>
+    </div>
+  </main>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":1280,"height":900}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

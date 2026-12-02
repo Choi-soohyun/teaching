@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>와이어프레임 01 홈</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#333D4B}a:hover{color:#191F28}
+.box{background:#E5E8EB;border-radius:12px;display:flex;align-items:center;justify-content:center;color:#4E5968;font-size:13px;text-align:center}
+.ln{height:10px;background:#D1D6DB;border-radius:4px}
+.tag{display:inline-block;background:#E8F3FF;color:#1B64DA;font-size:11px;padding:2px 6px;border-radius:4px;font-weight:700}
+.btn{height:52px;border-radius:12px;background:#4E5968;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700;font-size:15px;border:0;width:100%;font-family:inherit}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1600px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #333D4B; display: flex; flex-direction: column">
+  <header style="height: 56px; padding: 0 20px; display: flex; align-items: center; justify-content: space-between; border-bottom: 1px solid #E5E8EB">
+    <div class="box" style="width: 96px; height: 28px">[로고]</div>
+    <div style="display: flex; gap: 12px; align-items: center"><span style="font-size: 14px">로그인</span><div class="box" style="width: 28px; height: 28px">≡</div></div>
+  </header>
+  <section style="padding: 32px 20px; display: flex; flex-direction: column; gap: 12px">
+    <span class="tag" style="align-self: flex-start">H1 · Organization · Person JSON-LD</span>
+    <h1 style="margin: 0; font-size: 26px; line-height: 1.35">[한 문장으로 쓴 핵심 가치 제안]</h1>
+    <p style="margin: 0; font-size: 15px; color: #4E5968">[누구를 위한, 어떤 결과를 주는 강의인지 2줄 설명]</p>
+    <div class="box" style="height: 200px; margin-top: 8px">히어로 이미지 / 소개 영상</div>
+    <button class="btn" style="margin-top: 8px">대표 강의 보러가기</button>
+  </section>
+  <section style="padding: 24px 20px; background: #F2F4F6; display: flex; flex-direction: column; gap: 12px">
+    <h2 style="margin: 0; font-size: 19px">상품 둘러보기</h2>
+    <div style="display: flex; flex-direction: column; gap: 10px">
+      <div style="background: #fff; border-radius: 12px; padding: 14px; display: flex; gap: 12px"><div class="box" style="width: 72px; height: 72px">썸네일</div><div style="flex: 1; display: flex; flex-direction: column; gap: 6px"><b style="font-size: 12px">동영상 강의</b><div class="ln" style="width: 90%"></div><div class="ln" style="width: 50%"></div></div></div>
+      <div style="background: #fff; border-radius: 12px; padding: 14px; display: flex; gap: 12px"><div class="box" style="width: 72px; height: 72px">표지</div><div style="flex: 1; display: flex; flex-direction: column; gap: 6px"><b style="font-size: 12px">전자책</b><div class="ln" style="width: 90%"></div><div class="ln" style="width: 50%"></div></div></div>
+      <div style="background: #fff; border-radius: 12px; padding: 14px; display: flex; gap: 12px"><div class="box" style="width: 72px; height: 72px">일정</div><div style="flex: 1; display: flex; flex-direction: column; gap: 6px"><b style="font-size: 12px">라이브 미팅</b><div class="ln" style="width: 90%"></div><div class="ln" style="width: 50%"></div></div></div>
+    </div>
+  </section>
+  <section style="padding: 24px 20px; display: flex; flex-direction: column; gap: 12px">
+    <h2 style="margin: 0; font-size: 19px">수강생 후기</h2>
+    <span class="tag" style="align-self: flex-start">Review · AggregateRating</span>
+    <div style="display: flex; gap: 10px; overflow: hidden"><div class="box" style="min-width: 240px; height: 120px">후기 카드 (가로 스크롤)</div><div class="box" style="min-width: 240px; height: 120px">후기 카드</div></div>
+  </section>
+  <section style="padding: 24px 20px; display: flex; flex-direction: column; gap: 12px">
+    <h2 style="margin: 0; font-size: 19px">최신 칼럼</h2>
+    <span class="tag" style="align-self: flex-start">내부 링크 → 칼럼 (SEO 허브)</span>
+    <div style="display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; gap: 12px"><div class="box" style="width: 96px; height: 64px">이미지</div><div style="flex: 1; display: flex; flex-direction: column; gap: 6px"><div class="ln"></div><div class="ln" style="width: 60%"></div></div></div>
+      <div style="display: flex; gap: 12px"><div class="box" style="width: 96px; height: 64px">이미지</div><div style="flex: 1; display: flex; flex-direction: column; gap: 6px"><div class="ln"></div><div class="ln" style="width: 60%"></div></div></div>
+      <div style="display: flex; gap: 12px"><div class="box" style="width: 96px; height: 64px">이미지</div><div style="flex: 1; display: flex; flex-direction: column; gap: 6px"><div class="ln"></div><div class="ln" style="width: 60%"></div></div></div>
+    </div>
+  </section>
+  <section style="margin: 8px 20px 24px; padding: 20px; background: #F2F4F6; border-radius: 16px; display: flex; flex-direction: column; gap: 10px">
+    <b style="font-size: 16px">무료 자료 받기</b>
+    <p style="margin: 0; font-size: 13px; color: #4E5968">[리드 마그넷: 전자책 샘플 / 미리보기 강의]</p>
+    <label style="font-size: 12px" for="wf-email">이메일</label>
+    <input id="wf-email" style="height: 44px; border: 1px solid #D1D6DB; border-radius: 10px; padding: 0 12px" placeholder="name@example.com">
+    <button class="btn">무료로 받기</button>
+  </section>
+  <footer style="padding: 24px 20px; background: #F9FAFB; font-size: 11px; color: #4E5968; display: flex; flex-direction: column; gap: 4px; margin-top: auto">
+    <span class="tag" style="align-self: flex-start">사업자 정보 · 통신판매업 신고번호 (법적 필수)</span>
+    <span>상호 [ ] · 대표 [ ] · 사업자등록번호 [ ]</span>
+    <span>이용약관 · 개인정보처리방침 · 환불정책</span>
+  </footer>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1600}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

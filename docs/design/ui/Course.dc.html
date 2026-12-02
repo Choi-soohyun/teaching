@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>디자인 시안 강의 상세</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1B64DA}a:hover{color:#1957C2}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 2000px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #191F28; display: flex; flex-direction: column; position: relative; letter-spacing: -0.3px">
+  <header style="height: 56px; padding: 0 8px; display: flex; align-items: center; justify-content: space-between">
+    <button aria-label="뒤로" style="width: 44px; height: 44px; border: 0; background: none; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333D4B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+    <button aria-label="공유" style="width: 44px; height: 44px; border: 0; background: none; display: flex; align-items: center; justify-content: center"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#333D4B" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 8l5-5 5 5M5 14v5a2 2 0 002 2h10a2 2 0 002-2v-5"/></svg></button>
+  </header>
+  <div style="margin: 0 20px; height: 210px; border-radius: 24px; background: #191F28; display: flex; align-items: center; justify-content: center; position: relative">
+    <div style="width: 60px; height: 60px; border-radius: 30px; background: rgba(255,255,255,0.18); display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></div>
+    <span style="position: absolute; left: 16px; bottom: 14px; font-size: 13px; font-weight: 700; color: #fff; background: rgba(0,0,0,0.4); padding: 4px 8px; border-radius: 6px">무료 미리보기</span>
+  </div>
+  <section style="padding: 24px 24px 20px; display: flex; flex-direction: column; gap: 10px">
+    <span style="font-size: 14px; font-weight: 500; color: #4E5968">동영상 강의 · [카테고리]</span>
+    <h1 style="margin: 0; font-size: 26px; line-height: 1.38; font-weight: 800; letter-spacing: -0.7px">[강의 제목]</h1>
+    <p style="margin: 0; font-size: 16px; line-height: 1.6; color: #4E5968">[이 강의를 마치면 할 수 있게 되는 것]</p>
+  </section>
+  <section style="margin: 0 20px; padding: 18px 8px; background: #F9FAFB; border-radius: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr))">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><b style="font-size: 18px">★ [4.9]</b><span style="font-size: 13px; color: #4E5968">후기 [N]개</span></div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px; border-left: 1px solid #E5E8EB; border-right: 1px solid #E5E8EB"><b style="font-size: 18px">[N]강</b><span style="font-size: 13px; color: #4E5968">[N]시간</span></div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><b style="font-size: 18px">[N]일</b><span style="font-size: 13px; color: #4E5968">수강 기간</span></div>
+  </section>
+  <nav style="margin-top: 24px; display: flex; padding: 0 12px; border-bottom: 1px solid #F2F4F6; position: sticky; top: 0; background: #fff">
+    <a href="#ui-intro" style="flex: 1; text-align: center; padding: 14px 0; font-size: 16px; font-weight: 700; color: #191F28; text-decoration: none; border-bottom: 2px solid #191F28">소개</a>
+    <a href="#ui-curri" style="flex: 1; text-align: center; padding: 14px 0; font-size: 16px; font-weight: 500; color: #6B7684; text-decoration: none">커리큘럼</a>
+    <a href="#ui-review" style="flex: 1; text-align: center; padding: 14px 0; font-size: 16px; font-weight: 500; color: #6B7684; text-decoration: none">후기</a>
+    <a href="#ui-faq" style="flex: 1; text-align: center; padding: 14px 0; font-size: 16px; font-weight: 500; color: #6B7684; text-decoration: none">FAQ</a>
+  </nav>
+  <section id="ui-intro" style="padding: 32px 24px; display: flex; flex-direction: column; gap: 14px">
+    <h2 style="margin: 0; font-size: 22px; font-weight: 700; letter-spacing: -0.5px">이런 분께 추천해요</h2>
+    <div style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2272EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span style="font-size: 16px; line-height: 1.5">[대상 1]</span></div>
+    <div style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2272EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span style="font-size: 16px; line-height: 1.5">[대상 2]</span></div>
+    <div style="display: flex; gap: 12px; align-items: flex-start"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#2272EB" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12l5 5 9-10"/></svg><span style="font-size: 16px; line-height: 1.5">[대상 3]</span></div>
+  </section>
+  <div style="height: 12px; background: #F2F4F6"></div>
+  <section id="ui-curri" style="padding: 32px 24px; display: flex; flex-direction: column; gap: 4px">
+    <h2 style="margin: 0 0 12px; font-size: 22px; font-weight: 700; letter-spacing: -0.5px">커리큘럼</h2>
+    <div style="background: #F9FAFB; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; justify-content: space-between; align-items: center"><b style="font-size: 16px">1. [섹션명]</b><span style="font-size: 14px; color: #4E5968">[N]강</span></div>
+      <div style="display: flex; justify-content: space-between; font-size: 15px"><span>1-1 [레슨명]</span><span style="font-size: 13px; font-weight: 700; color: #1B64DA">미리보기</span></div>
+      <div style="display: flex; justify-content: space-between; font-size: 15px; color: #4E5968"><span>1-2 [레슨명]</span><span>[mm:ss]</span></div>
+      <div style="display: flex; justify-content: space-between; font-size: 15px; color: #4E5968"><span>1-3 [레슨명]</span><span>[mm:ss]</span></div>
+    </div>
+    <div style="padding: 18px; display: flex; justify-content: space-between"><b style="font-size: 16px">2. [섹션명]</b><span style="font-size: 14px; color: #4E5968">[N]강</span></div>
+    <div style="padding: 18px; display: flex; justify-content: space-between"><b style="font-size: 16px">3. [섹션명]</b><span style="font-size: 14px; color: #4E5968">[N]강</span></div>
+  </section>
+  <div style="height: 12px; background: #F2F4F6"></div>
+  <section style="padding: 32px 24px; display: flex; gap: 16px; align-items: center">
+    <div style="width: 64px; height: 64px; border-radius: 32px; background: #E5E8EB"></div>
+    <div style="flex: 1; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #4E5968">강사</span><b style="font-size: 18px">[이름]</b><span style="font-size: 14px; color: #4E5968">[경력 한 줄]</span></div>
+  </section>
+  <div style="height: 12px; background: #F2F4F6"></div>
+  <section id="ui-review" style="padding: 32px 24px; display: flex; flex-direction: column; gap: 12px">
+    <h2 style="margin: 0 0 4px; font-size: 22px; font-weight: 700; letter-spacing: -0.5px">수강생 후기 <span style="color: #1B64DA">[N]</span></h2>
+    <div style="background: #F9FAFB; border-radius: 16px; padding: 18px; display: flex; flex-direction: column; gap: 8px"><span style="color: #2272EB; letter-spacing: 2px" aria-label="별점 5점">★★★★★</span><p style="margin: 0; font-size: 15px; line-height: 1.6">[실제 후기]</p><span style="font-size: 13px; color: #6B7684">[수강생] · [MM.DD]</span></div>
+  </section>
+  <div style="height: 12px; background: #F2F4F6"></div>
+  <section id="ui-faq" style="padding: 32px 24px 140px; display: flex; flex-direction: column">
+    <h2 style="margin: 0 0 8px; font-size: 22px; font-weight: 700; letter-spacing: -0.5px">자주 묻는 질문</h2>
+    <div style="padding: 18px 0; border-bottom: 1px solid #F2F4F6; display: flex; flex-direction: column; gap: 10px"><b style="font-size: 16px">Q. 수강 기간은 얼마나 되나요?</b><p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4E5968">[결제일로부터 N일 동안 무제한으로 볼 수 있어요.]</p></div>
+    <div style="padding: 18px 0; border-bottom: 1px solid #F2F4F6; display: flex; justify-content: space-between"><b style="font-size: 16px">Q. 환불은 어떻게 하나요?</b><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7684" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+    <div style="padding: 18px 0; display: flex; justify-content: space-between"><b style="font-size: 16px">Q. 모바일로도 볼 수 있나요?</b><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#6B7684" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></div>
+  </section>
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 28px; background: #fff; box-shadow: 0 -1px 0 #F2F4F6; display: flex; gap: 16px; align-items: center">
+    <div style="display: flex; flex-direction: column"><span style="font-size: 13px; color: #6B7684; text-decoration: line-through">[정가]</span><div style="display: flex; gap: 6px; align-items: baseline"><b style="font-size: 15px; color: #1B64DA">[N]%</b><b style="font-size: 20px">[판매가]</b></div></div>
+    <button style="flex: 1; height: 56px; border-radius: 16px; border: 0; background: #2272EB; color: #fff; font-size: 17px; font-weight: 700; font-family: inherit">수강 신청하기</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":2000}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>

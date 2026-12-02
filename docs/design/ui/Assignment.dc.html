@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<title>디자인 시안 과제 게시판</title>
+<script src="./support.js"></script>
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Sans+KR:wght@400;500;700;800&amp;display=swap">
+<style>
+body{margin:0}
+a{color:#1B64DA}a:hover{color:#1957C2}
+</style>
+</helmet>
+<div style="width: 390px; min-height: 1400px; background: #fff; font-family: 'Noto Sans KR', sans-serif; color: #191F28; display: flex; flex-direction: column; position: relative; letter-spacing: -0.3px">
+  <header style="height: 56px; padding: 0 8px; display: flex; align-items: center">
+    <button aria-label="뒤로" style="width: 44px; height: 44px; border: 0; background: none; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#333D4B" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M15 6l-6 6 6 6"/></svg></button>
+  </header>
+  <section style="padding: 4px 24px 20px; display: flex; flex-direction: column; gap: 8px">
+    <h1 style="margin: 0; font-size: 26px; font-weight: 800; letter-spacing: -0.7px">과제</h1>
+    <span style="font-size: 15px; color: #4E5968">[강의 제목]</span>
+  </section>
+  <section style="margin: 0 20px; padding: 20px; background: #F9FAFB; border-radius: 20px; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr))">
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><b style="font-size: 22px">[4]</b><span style="font-size: 13px; color: #4E5968">제출</span></div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><b style="font-size: 22px; color: #1B64DA">[2]</b><span style="font-size: 13px; color: #4E5968">새 피드백</span></div>
+    <div style="display: flex; flex-direction: column; align-items: center; gap: 4px"><b style="font-size: 22px">[1]</b><span style="font-size: 13px; color: #4E5968">남은 과제</span></div>
+  </section>
+  <div style="display: flex; gap: 8px; padding: 24px 20px 8px">
+    <button style="height: 40px; padding: 0 16px; border-radius: 20px; border: 0; background: #191F28; color: #fff; font-size: 15px; font-weight: 700; font-family: inherit">전체</button>
+    <button style="height: 40px; padding: 0 16px; border-radius: 20px; border: 0; background: #F2F4F6; color: #333D4B; font-size: 15px; font-weight: 500; font-family: inherit">미제출</button>
+    <button style="height: 40px; padding: 0 16px; border-radius: 20px; border: 0; background: #F2F4F6; color: #333D4B; font-size: 15px; font-weight: 500; font-family: inherit">피드백</button>
+  </div>
+  <section style="padding: 8px 24px; display: flex; flex-direction: column">
+    <a href="#" style="text-decoration: none; color: inherit; padding: 18px 0; border-bottom: 1px solid #F2F4F6; display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; align-items: center"><b style="font-size: 17px">과제 3. [과제명]</b><span style="font-size: 13px; font-weight: 700; color: #fff; background: #2272EB; padding: 4px 8px; border-radius: 6px">D-[N]</span></div><span style="font-size: 14px; color: #4E5968">아직 제출하지 않았어요</span></a>
+    <a href="#" style="text-decoration: none; color: inherit; padding: 18px 0; border-bottom: 1px solid #F2F4F6; display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; align-items: center"><b style="font-size: 17px">과제 2. [과제명]</b><span style="font-size: 13px; font-weight: 700; color: #1B64DA; background: #E8F3FF; padding: 4px 8px; border-radius: 6px">피드백 도착</span></div><span style="font-size: 14px; color: #4E5968">[MM.DD] 제출</span></a>
+    <a href="#" style="text-decoration: none; color: inherit; padding: 18px 0; border-bottom: 1px solid #F2F4F6; display: flex; flex-direction: column; gap: 6px"><div style="display: flex; justify-content: space-between; align-items: center"><b style="font-size: 17px">과제 1. [과제명]</b><span style="font-size: 13px; font-weight: 700; color: #4E5968; background: #F2F4F6; padding: 4px 8px; border-radius: 6px">완료</span></div><span style="font-size: 14px; color: #4E5968">[MM.DD] 제출</span></a>
+  </section>
+  <section style="margin: 24px 20px 140px; padding: 22px; background: #F9FAFB; border-radius: 24px; display: flex; flex-direction: column; gap: 14px">
+    <span style="font-size: 14px; font-weight: 700; color: #4E5968">과제 2 · 받은 피드백</span>
+    <div style="display: flex; gap: 10px; align-items: center"><div style="width: 36px; height: 36px; border-radius: 18px; background: #E5E8EB"></div><div style="display: flex; flex-direction: column"><b style="font-size: 15px">[강사 이름]</b><span style="font-size: 13px; color: #6B7684">[MM.DD]</span></div></div>
+    <p style="margin: 0; font-size: 15px; line-height: 1.65; background: #fff; padding: 16px; border-radius: 16px">[강사가 남긴 피드백 내용이 여기에 표시돼요]</p>
+    <label for="ui-reply" style="font-size: 14px; font-weight: 700">답글 남기기</label>
+    <div style="display: flex; gap: 8px"><input id="ui-reply" style="flex: 1; min-width: 0; height: 48px; border: 0; border-radius: 14px; padding: 0 14px; font-size: 15px; font-family: inherit; background: #fff" placeholder="궁금한 점을 남겨주세요"><button style="height: 48px; padding: 0 16px; border-radius: 14px; border: 0; background: #E8F3FF; color: #1B64DA; font-size: 15px; font-weight: 700; font-family: inherit">등록</button></div>
+  </section>
+  <div style="position: absolute; left: 0; right: 0; bottom: 0; padding: 12px 20px 28px; background: #fff">
+    <button style="width: 100%; height: 56px; border-radius: 16px; border: 0; background: #2272EB; color: #fff; font-size: 17px; font-weight: 700; font-family: inherit">과제 3 제출하기</button>
+  </div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"$preview":{"width":390,"height":1400}}'>
+class Component extends DCLogic {
+renderVals() { return {}; }
+}
+</script>
+</body>
+</html>
