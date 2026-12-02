@@ -8,7 +8,7 @@
 ## 스택
 - Next.js 16 (App Router, `src/`), TypeScript, Tailwind CSS v4, 폰트 Pretendard (npm 패키지, dynamic subset)
 - DB: Supabase PostgreSQL + Drizzle ORM (`src/db/schema.ts`, 마이그레이션 `drizzle/`)
-- 인증: Supabase Auth (카카오·네이버·구글·이메일) / 결제: 토스페이먼츠 / 영상: Vimeo / 파일: Cloudflare R2 / 라이브: Zoom
+- 인증: Supabase Auth (카카오·구글·이메일 OTP/매직링크. 네이버는 런칭 후 추가 예정) / 결제: 토스페이먼츠 / 영상: Vimeo / 파일: Cloudflare R2 / 라이브: Zoom
 - 명령: `npm run dev`, `npm run build`, `npm run lint`, `npm run typecheck`, `npm run db:generate`
 
 ## 폴더 규칙
