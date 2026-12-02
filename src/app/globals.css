@@ -1,0 +1,48 @@
+@import "tailwindcss";
+
+/*
+ * 디자인 토큰 (토스 스타일 미감).
+ * 포인트 색을 바꾸려면 --color-primary* 값만 바꾸면 사이트 전체에 반영된다.
+ * 텍스트 대비 WCAG AA(4.5:1)를 지키도록 고른 값이다.
+ */
+@theme {
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, system-ui, "Apple SD Gothic Neo", "Noto Sans KR", sans-serif;
+
+  --color-primary: #2272eb;        /* 버튼 배경 (흰 글자 대비 4.5:1) */
+  --color-primary-strong: #1b64da; /* 작은 강조 텍스트·링크 */
+  --color-primary-soft: #e8f3ff;   /* 연한 강조 면 */
+  --color-primary-bright: #3182f6; /* 진행 바 등 글자 아닌 요소 */
+
+  --color-ink: #191f28;            /* 본문 제목 */
+  --color-ink-2: #333d4b;          /* 본문 */
+  --color-ink-3: #4e5968;          /* 보조 텍스트 */
+  --color-ink-4: #6b7684;          /* 흰 배경 위 캡션 전용 */
+  --color-line: #e5e8eb;
+  --color-surface: #f2f4f6;        /* 섹션 구분 면 */
+  --color-surface-2: #f9fafb;
+
+  --radius-card: 20px;
+  --radius-button: 16px;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  background: #fff;
+  color: var(--color-ink);
+  font-family: var(--font-sans);
+  letter-spacing: -0.01em;
+  word-break: keep-all;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* 아코디언(details) 기본 마커 제거 */
+summary::-webkit-details-marker {
+  display: none;
+}
